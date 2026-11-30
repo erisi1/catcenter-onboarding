@@ -36,6 +36,11 @@ It is safe to re-run: devices that are already managed are skipped.
 | Network | SSH (22) and SNMP (161/UDP) from the Catalyst Center enterprise interfaces to every device. Discovery runs from Catalyst Center, not from the script host |
 | Sites (optional) | Target buildings and floors must exist under **Design > Network Hierarchy**. Names are case-sensitive |
 
+**Multi-node (HA) clusters** work the same way. Set `DNAC_HOST` to the cluster VIP or FQDN, not to a single
+node, so the script follows a failover; it retries connection errors and 5xx responses and logs in again when
+needed. Discovery traffic can come from any node's enterprise interface, so device ACLs and SNMP views must allow
+the VIP **and every node's enterprise IP**. If only the VIP is allowed, discovery fails intermittently.
+
 Devices that have never been managed by Catalyst Center also need SSH v2 with an RSA key of at least 2048 bits, a
 user matching the CLI credential, and an SNMP user/community matching the SNMP credential.
 
