@@ -7,6 +7,8 @@
 - New `--env-file` option. Command-line options and existing environment variables override the file.
 - Warns when a `.env` file containing a password is readable by other users.
 - Automated test suite against a local Catalyst Center mock, and GitHub Actions CI.
+- Validated on a lab Catalyst Center: discovery, inventory sync and site assignment of a 9300 stack
+  (`Managed - Site Assigned`), plus area and wrong-case site paths correctly reported as `Blocked`.
 
 ## 2.0.1 (2026-11-30)
 
