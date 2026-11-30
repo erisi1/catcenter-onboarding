@@ -9,6 +9,8 @@
 - Automated test suite against a local Catalyst Center mock, and GitHub Actions CI.
 - Validated on a lab Catalyst Center: discovery, inventory sync and site assignment of a 9300 stack
   (`Managed - Site Assigned`), plus area and wrong-case site paths correctly reported as `Blocked`.
+- Validated batching on a lab Catalyst Center: consecutive IPs collapsed into one range, two discovery
+  jobs run in parallel with mixed results, multi-device inventory wait, and clean-up of finished jobs.
 
 ## 2.0.1 (2026-11-30)
 
