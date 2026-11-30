@@ -1,0 +1,11 @@
+ip_address,hostname,serial_number,site_hierarchy,cli_profile,snmp_profile
+10.0.0.1,lab-sw-1,,Global/Lab/BLD1,dnac_cli,DNACAES128_SNMP
+10.0.0.99,LAB-SW-1.corp.local,,Global/Lab/BLD1,dnac_cli,DNACAES128_SNMP
+10.0.0.10,new-sw-10,,Global/Lab/BLD1,dnac_cli,DNACAES128_SNMP
+10.0.0.11,new-sw-11,,,dnac_cli,DNACAES128_SNMP
+10.0.0.12,dead-sw-12,,Global/Lab/BLD1,dnac_cli,DNACAES128_SNMP
+10.0.0.13,bad-cred,,Global/Lab/BLD1,wrong_cli,DNACAES128_SNMP
+10.0.0.14,area-site,,Global/Lab,dnac_cli,DNACAES128_SNMP
+10.0.0.15,case-site,,global/lab/bld1,dnac_cli,DNACAES128_SNMP
+10.0.0.10,dup,,Global/Lab/BLD1,dnac_cli,DNACAES128_SNMP
+not-an-ip,bad,,,dnac_cli,DNACAES128_SNMP

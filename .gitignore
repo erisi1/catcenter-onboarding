@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Run output
+catalyst_center_onboarding_*.log
+catalyst_center_onboarding_audit_*.csv
+serials_not_in_input_*.csv
+
+# Device exports in the project root (customer data); use examples/ for shareable samples
+/*.csv
+/*.xlsx
+/*.xlsm
+
+# Python / editors
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+.cursor/
+.claude/
+.DS_Store

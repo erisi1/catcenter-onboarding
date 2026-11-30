@@ -1,0 +1,4 @@
+ip_address,hostname,serial_number,site_hierarchy,cli_profile,snmp_profile,device_type
+192.0.2.10,bld1-sw-acc-idf1-1,FOC12345ABC,Global/USA/Texas/Austin/BLD1,campus_cli,campus_snmpv3,C9300-48P
+192.0.2.11,bld1-sw-acc-idf2-1,FOC12345ABD FOC12345ABE,Global/USA/Texas/Austin/BLD1/Floor2,campus_cli,campus_snmpv3,C9300-48U
+192.0.2.20,bld2-rtr-wan-1,FGL98765XYZ,,campus_cli,campus_snmpv3,C8300-1N1S

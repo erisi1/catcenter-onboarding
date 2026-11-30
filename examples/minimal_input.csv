@@ -1,0 +1,4 @@
+ip_address,hostname
+192.0.2.10,bld1-sw-acc-idf1-1
+192.0.2.11,bld1-sw-acc-idf2-1
+198.51.100.5,bld2-sw-acc-mdf-1.corp.example.com
