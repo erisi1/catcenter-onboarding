@@ -92,8 +92,13 @@ SolarWinds export names are recognised.
 \* Can be omitted when `DNAC_DEFAULT_CLI_PROFILE` / `DNAC_DEFAULT_SNMP_PROFILE` (or the matching command-line
 options) are set, which is convenient when one credential set is used everywhere.
 
-Examples: [`examples/solarwinds_input_template.csv`](examples/solarwinds_input_template.csv) (all columns) and
-[`examples/minimal_input.csv`](examples/minimal_input.csv) (IP and hostname only, with default credentials).
+Examples:
+
+| File | Columns | Use when |
+|---|---|---|
+| [`examples/solarwinds_input_template.csv`](examples/solarwinds_input_template.csv) | IP, hostname, CLI and SNMP credential | Standard case. Devices are onboarded without a site and assigned to sites later in Catalyst Center |
+| [`examples/minimal_input.csv`](examples/minimal_input.csv) | IP and hostname | One credential set for all devices, given with `DNAC_DEFAULT_CLI_PROFILE` / `DNAC_DEFAULT_SNMP_PROFILE` |
+| [`examples/input_with_sites.csv`](examples/input_with_sites.csv) | All columns, including site and serial | The site hierarchy already exists and the script should also assign sites |
 
 ## Configuration
 
